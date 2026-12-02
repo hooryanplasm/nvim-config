@@ -14,7 +14,21 @@ require("mini.files").setup({
   },
   windows = { preview = true },
 })
-require("neoscroll").setup({ duration = 100, easing = "sine" })
+require("snacks").setup({
+  indent = { enabled = true },
+  dashboard = {
+    enabled = true,
+    sections = {
+      { section = "header" },
+      { section = "keys", gap = 1, padding = 1 },
+      { section = "recent_files", limit = 5, padding = 1 },
+    },
+  },
+  notifier = { enabled = true, timeout = 3000 },
+  scroll = { enabled = true },
+  words = { enabled = true },
+})
+
 require("todo-comments").setup()
 require("mini.pairs").setup()
 require("nvim-web-devicons").setup()

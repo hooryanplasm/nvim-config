@@ -5,7 +5,6 @@ vim.pack.add({
   "https://github.com/nvim-lualine/lualine.nvim",
   "https://github.com/nvim-tree/nvim-web-devicons",
   "https://github.com/folke/snacks.nvim",
-  "https://github.com/karb94/neoscroll.nvim",
   "https://github.com/lewis6991/gitsigns.nvim",
   "https://github.com/nvim-mini/mini.pairs",
   "https://github.com/folke/todo-comments.nvim",
