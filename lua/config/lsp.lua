@@ -20,7 +20,7 @@ vim.lsp.enable({
   "gopls",
   "pyright",
   "nixd",
-  "sqls",
+  -- "sqls",
 })
 
 vim.api.nvim_create_autocmd("LspAttach", {

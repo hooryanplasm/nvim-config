@@ -1,6 +1,19 @@
 vim.opt.background = "dark"
-vim.cmd.colorscheme("kanagawa-dragon")
+-- vim.opt.background = "light"
+-- vim.cmd.colorscheme("kanagawa-dragon")
+vim.cmd.colorscheme("gruvbox-material")
 
+if vim.uri == nil and vim.uri_to_fname ~= nil then
+  vim.uri = { to_fname = vim.uri_to_fname, from_fname = vim.uri_from_fname }
+end
+
+require("mini.files").setup({
+  options = {
+    permanent_delete = false,
+    use_as_default_explorer = true,
+  },
+  windows = { preview = true },
+})
 require("neoscroll").setup({ duration = 100, easing = "sine" })
 require("todo-comments").setup()
 require("mini.pairs").setup()
@@ -14,12 +27,6 @@ require("which-key").setup({
     { "<leader>s", group = "[S]earch", mode = { "n", "v" } },
     { "<leader>t", group = "[T]oggle" },
     { "gr", group = "LSP Actions", mode = { "n" } },
-  },
-})
-
-require("oil").setup({
-  view_options = {
-    show_hidden = true,
   },
 })
 

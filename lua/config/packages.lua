@@ -1,6 +1,6 @@
 vim.pack.add({
   "https://github.com/ibhagwan/fzf-lua",
-  "https://github.com/stevearc/oil.nvim",
+  "https://github.com/nvim-mini/mini.files",
   "https://github.com/folke/which-key.nvim",
   "https://github.com/nvim-lualine/lualine.nvim",
   "https://github.com/nvim-tree/nvim-web-devicons",

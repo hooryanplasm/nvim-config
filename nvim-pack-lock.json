@@ -41,6 +41,10 @@
       "rev": "a905eeebc4e63fdc48b5135d3bf8aea5618fb21c",
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
+    "mini.files": {
+      "rev": "bf671396edd8b462c98044376582bb3a2ce79a80",
+      "src": "https://github.com/nvim-mini/mini.files"
+    },
     "mini.pairs": {
       "rev": "42387c7fe68fc0b6e95eaf37f1bb76e7bffaa0d9",
       "src": "https://github.com/nvim-mini/mini.pairs"
@@ -64,10 +68,6 @@
     "oasis.nvim": {
       "rev": "fd1ede7a8721657f302188100c832c4575651e3e",
       "src": "https://github.com/uhs-robert/oasis.nvim"
-    },
-    "oil.nvim": {
-      "rev": "0fcc83805ad11cf714a949c98c605ed717e0b83e",
-      "src": "https://github.com/stevearc/oil.nvim"
     },
     "olive-crt.nvim": {
       "rev": "eaf42899fb2970bb5857bb7fa617fcaa96365e20",
