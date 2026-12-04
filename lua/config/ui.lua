@@ -3,10 +3,6 @@ vim.opt.background = "dark"
 -- vim.cmd.colorscheme("kanagawa-dragon")
 vim.cmd.colorscheme("gruvbox-material")
 
-if vim.uri == nil and vim.uri_to_fname ~= nil then
-  vim.uri = { to_fname = vim.uri_to_fname, from_fname = vim.uri_from_fname }
-end
-
 require("mini.files").setup({
   options = {
     permanent_delete = false,
@@ -14,6 +10,7 @@ require("mini.files").setup({
   },
   windows = { preview = true },
 })
+
 require("snacks").setup({
   indent = { enabled = true },
   dashboard = {
