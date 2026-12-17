@@ -16,9 +16,17 @@ require("snacks").setup({
   dashboard = {
     enabled = true,
     sections = {
-      { section = "header" },
-      { section = "keys", gap = 1, padding = 1 },
-      { section = "recent_files", limit = 5, padding = 1 },
+      {
+        section = "terminal",
+        cmd = "fastfetch",
+        height = 17,
+        padding = 1,
+      },
+      {
+        pane = 2,
+        { section = "keys", gap = 1, padding = 1 },
+        { section = "startup" },
+      },
     },
   },
   notifier = { enabled = true, timeout = 3000 },
